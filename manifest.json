@@ -1,0 +1,16 @@
+{
+  "name": "金刚般若波罗蜜经 · 现代生活交互研习馆",
+  "short_name": "金刚经研习",
+  "description": "全本32分、192句逐章逐句多语种考释与现代生活指导交互系统",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f5ef",
+  "theme_color": "#8a5628",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
